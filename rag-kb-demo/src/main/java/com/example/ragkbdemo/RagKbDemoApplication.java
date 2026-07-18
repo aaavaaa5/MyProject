@@ -8,6 +8,7 @@ import org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration;
 public class RagKbDemoApplication {
 
     public static void main(String[] args) {
+        System.out.println("hello world");
         SpringApplication.run(RagKbDemoApplication.class, args);
     }
 }
